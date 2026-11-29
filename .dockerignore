@@ -1,0 +1,17 @@
+# Cartelle di build e artefatti locali
+build/
+*.o
+*.obj
+*.a
+*.so
+modello_finale.obj
+
+# Eventuali cartelle di dipendenze scaricate in locale
+third_party/
+deps/
+
+# Controllo versione e file temporanei/IDE
+.git/
+.gitignore
+*.user
+*~
